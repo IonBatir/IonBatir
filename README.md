@@ -1,6 +1,6 @@
 # Ion Batîr
 
-Software engineer in St. Gallen, Switzerland. I've spent eight years building web and mobile products with React and TypeScript, and I've led the frontend team on the biggest of them. I'm now going deeper into backend work with Node.js.
+I'm a full-stack software engineer. I've spent eight years building web and mobile products with React and TypeScript, and I've led the frontend team on the biggest of them. I'm now going deeper into backend work with Node.js.
 
 [ionbatir.dev](https://ionbatir.dev) · [LinkedIn](https://www.linkedin.com/in/ion-batir) · [ion@ionbatir.dev](mailto:ion@ionbatir.dev)
 
