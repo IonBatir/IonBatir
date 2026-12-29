@@ -17,6 +17,7 @@ Most of my work is in private client repositories, so here is what I did there.
 
 ## On GitHub
 
+- [**waletly**](https://github.com/IonBatir/waletly): a personal finance app for wallets in several currencies. Next.js, TypeScript and Firebase, with unit, database and browser tests. [Live app](https://waletly-ed36d.web.app)
 - [**hama-sirium**](https://github.com/IonBatir/hama-sirium): an Android app that controls a Hama smart speaker over the local network and makes it work with AirPlay. Kotlin, with a simulated speaker for testing without the hardware.
 
 ## Tools I use
